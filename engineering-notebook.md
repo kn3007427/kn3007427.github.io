@@ -5,7 +5,9 @@
 - [Day 4](#day-4)
 - [Day 5](#day-5)
 - [Day 6](#day-6)
-
+- [Day 7](#day-7)
+- [Day 8](#day-8)
+- [Day 9](#day-9)
 
 
 ## Day 1
@@ -135,6 +137,46 @@ Today I learned how to measure the length and width of objects and use scales to
 
 
 ---------
+
+## Day 7
+
+— Date: 11/19/2026
+
+We watched a video and debate about it during class
+
+---------
+
+
+## Day 8
+
+— Date: 11/23/2026
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
